@@ -1,0 +1,412 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1376 1090" width="1376" height="1090">
+<rect width="100%" height="100%" fill="#fafafa"/>
+<text x="688" y="46" font-size="26" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">Apple IIe Enhanced keyboard replica — принципиальная схема</text>
+<text x="688" y="74" font-size="14" fill="#555" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans">63 переключателя MX, пассивная матрица 10 × 8 без диодов, разъём J17 (IDC 2×13). Декодер — на материнской плате Apple IIe.</text>
+<rect x="30" y="120" width="190" height="492" rx="10" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="125" y="148" font-size="16" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">J17  IDC 2×13</text>
+<circle cx="60" cy="172" r="4" fill="#1f6feb"/>
+<text x="74" y="176" font-size="12" fill="#777" text-anchor="start" font-weight="normal" font-family="DejaVu Sans">1</text>
+<text x="106" y="176" font-size="13" fill="#1f6feb" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">Y0</text>
+<circle cx="60" cy="189" r="4" fill="#1f6feb"/>
+<text x="74" y="193" font-size="12" fill="#777" text-anchor="start" font-weight="normal" font-family="DejaVu Sans">2</text>
+<text x="106" y="193" font-size="13" fill="#1f6feb" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">Y1</text>
+<circle cx="60" cy="206" r="4" fill="#2a7d2e"/>
+<text x="74" y="210" font-size="12" fill="#777" text-anchor="start" font-weight="normal" font-family="DejaVu Sans">3</text>
+<text x="106" y="210" font-size="13" fill="#2a7d2e" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">+5V</text>
+<circle cx="60" cy="223" r="4" fill="#1f6feb"/>
+<text x="74" y="227" font-size="12" fill="#777" text-anchor="start" font-weight="normal" font-family="DejaVu Sans">4</text>
+<text x="106" y="227" font-size="13" fill="#1f6feb" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">Y2</text>
+<circle cx="60" cy="240" r="4" fill="#7a3fb0"/>
+<text x="74" y="244" font-size="12" fill="#777" text-anchor="start" font-weight="normal" font-family="DejaVu Sans">5</text>
+<text x="106" y="244" font-size="13" fill="#7a3fb0" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">SW1</text>
+<circle cx="60" cy="257" r="4" fill="#1f6feb"/>
+<text x="74" y="261" font-size="12" fill="#777" text-anchor="start" font-weight="normal" font-family="DejaVu Sans">6</text>
+<text x="106" y="261" font-size="13" fill="#1f6feb" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">Y3</text>
+<circle cx="60" cy="274" r="4" fill="#7a3fb0"/>
+<text x="74" y="278" font-size="12" fill="#777" text-anchor="start" font-weight="normal" font-family="DejaVu Sans">7</text>
+<text x="106" y="278" font-size="13" fill="#7a3fb0" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">SW0</text>
+<circle cx="60" cy="291" r="4" fill="#1f6feb"/>
+<text x="74" y="295" font-size="12" fill="#777" text-anchor="start" font-weight="normal" font-family="DejaVu Sans">8</text>
+<text x="106" y="295" font-size="13" fill="#1f6feb" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">Y4</text>
+<circle cx="60" cy="308" r="4" fill="#7a3fb0"/>
+<text x="74" y="312" font-size="12" fill="#777" text-anchor="start" font-weight="normal" font-family="DejaVu Sans">9</text>
+<text x="106" y="312" font-size="13" fill="#7a3fb0" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">CAPSLOCK</text>
+<circle cx="60" cy="325" r="4" fill="#1f6feb"/>
+<text x="74" y="329" font-size="12" fill="#777" text-anchor="start" font-weight="normal" font-family="DejaVu Sans">10</text>
+<text x="106" y="329" font-size="13" fill="#1f6feb" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">Y5</text>
+<circle cx="60" cy="342" r="4" fill="#7a3fb0"/>
+<text x="74" y="346" font-size="12" fill="#777" text-anchor="start" font-weight="normal" font-family="DejaVu Sans">11</text>
+<text x="106" y="346" font-size="13" fill="#7a3fb0" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">CNTL</text>
+<circle cx="60" cy="359" r="4" fill="#1f6feb"/>
+<text x="74" y="363" font-size="12" fill="#777" text-anchor="start" font-weight="normal" font-family="DejaVu Sans">12</text>
+<text x="106" y="363" font-size="13" fill="#1f6feb" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">Y8</text>
+<circle cx="60" cy="376" r="4" fill="#2a7d2e"/>
+<text x="74" y="380" font-size="12" fill="#777" text-anchor="start" font-weight="normal" font-family="DejaVu Sans">13</text>
+<text x="106" y="380" font-size="13" fill="#2a7d2e" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">GND</text>
+<circle cx="60" cy="393" r="4" fill="#d9730d"/>
+<text x="74" y="397" font-size="12" fill="#777" text-anchor="start" font-weight="normal" font-family="DejaVu Sans">14</text>
+<text x="106" y="397" font-size="13" fill="#d9730d" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">X0</text>
+<circle cx="60" cy="410" r="4" fill="#7a3fb0"/>
+<text x="74" y="414" font-size="12" fill="#777" text-anchor="start" font-weight="normal" font-family="DejaVu Sans">15</text>
+<text x="106" y="414" font-size="13" fill="#7a3fb0" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">RESET</text>
+<circle cx="60" cy="427" r="4" fill="#d9730d"/>
+<text x="74" y="431" font-size="12" fill="#777" text-anchor="start" font-weight="normal" font-family="DejaVu Sans">16</text>
+<text x="106" y="431" font-size="13" fill="#d9730d" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">X2</text>
+<circle cx="60" cy="444" r="4" fill="#d9730d"/>
+<text x="74" y="448" font-size="12" fill="#777" text-anchor="start" font-weight="normal" font-family="DejaVu Sans">17</text>
+<text x="106" y="448" font-size="13" fill="#d9730d" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">X7</text>
+<circle cx="60" cy="461" r="4" fill="#d9730d"/>
+<text x="74" y="465" font-size="12" fill="#777" text-anchor="start" font-weight="normal" font-family="DejaVu Sans">18</text>
+<text x="106" y="465" font-size="13" fill="#d9730d" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">X1</text>
+<circle cx="60" cy="478" r="4" fill="#d9730d"/>
+<text x="74" y="482" font-size="12" fill="#777" text-anchor="start" font-weight="normal" font-family="DejaVu Sans">19</text>
+<text x="106" y="482" font-size="13" fill="#d9730d" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">X5</text>
+<circle cx="60" cy="495" r="4" fill="#d9730d"/>
+<text x="74" y="499" font-size="12" fill="#777" text-anchor="start" font-weight="normal" font-family="DejaVu Sans">20</text>
+<text x="106" y="499" font-size="13" fill="#d9730d" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">X3</text>
+<circle cx="60" cy="512" r="4" fill="#d9730d"/>
+<text x="74" y="516" font-size="12" fill="#777" text-anchor="start" font-weight="normal" font-family="DejaVu Sans">21</text>
+<text x="106" y="516" font-size="13" fill="#d9730d" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">X4</text>
+<circle cx="60" cy="529" r="4" fill="#1f6feb"/>
+<text x="74" y="533" font-size="12" fill="#777" text-anchor="start" font-weight="normal" font-family="DejaVu Sans">22</text>
+<text x="106" y="533" font-size="13" fill="#1f6feb" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">Y9</text>
+<circle cx="60" cy="546" r="4" fill="#1f6feb"/>
+<text x="74" y="550" font-size="12" fill="#777" text-anchor="start" font-weight="normal" font-family="DejaVu Sans">23</text>
+<text x="106" y="550" font-size="13" fill="#1f6feb" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">Y6</text>
+<circle cx="60" cy="563" r="4" fill="#7a3fb0"/>
+<text x="74" y="567" font-size="12" fill="#777" text-anchor="start" font-weight="normal" font-family="DejaVu Sans">24</text>
+<text x="106" y="567" font-size="13" fill="#7a3fb0" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">SHIFT</text>
+<circle cx="60" cy="580" r="4" fill="#1f6feb"/>
+<text x="74" y="584" font-size="12" fill="#777" text-anchor="start" font-weight="normal" font-family="DejaVu Sans">25</text>
+<text x="106" y="584" font-size="13" fill="#1f6feb" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">Y7</text>
+<circle cx="60" cy="597" r="4" fill="#d9730d"/>
+<text x="74" y="601" font-size="12" fill="#777" text-anchor="start" font-weight="normal" font-family="DejaVu Sans">26</text>
+<text x="106" y="601" font-size="13" fill="#d9730d" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">X6</text>
+<text x="125" y="632" font-size="11" fill="#777" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans">* линии SHIFT, CNTL, RESET, CAPSLOCK,</text>
+<text x="125" y="648" font-size="11" fill="#777" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans">SW0, SW1 — активный низкий (на GND)</text>
+<text x="812" y="126" font-size="18" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">Матрица клавиш (строка Y × столбец X)</text>
+<line x1="420" y1="150" x2="420" y2="748" stroke="#d9730d" stroke-width="2.4"/>
+<text x="420" y="146" font-size="15" fill="#d9730d" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">X0</text>
+<line x1="532" y1="150" x2="532" y2="748" stroke="#d9730d" stroke-width="2.4"/>
+<text x="532" y="146" font-size="15" fill="#d9730d" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">X1</text>
+<line x1="644" y1="150" x2="644" y2="748" stroke="#d9730d" stroke-width="2.4"/>
+<text x="644" y="146" font-size="15" fill="#d9730d" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">X2</text>
+<line x1="756" y1="150" x2="756" y2="748" stroke="#d9730d" stroke-width="2.4"/>
+<text x="756" y="146" font-size="15" fill="#d9730d" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">X3</text>
+<line x1="868" y1="150" x2="868" y2="748" stroke="#d9730d" stroke-width="2.4"/>
+<text x="868" y="146" font-size="15" fill="#d9730d" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">X4</text>
+<line x1="980" y1="150" x2="980" y2="748" stroke="#d9730d" stroke-width="2.4"/>
+<text x="980" y="146" font-size="15" fill="#d9730d" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">X5</text>
+<line x1="1092" y1="150" x2="1092" y2="748" stroke="#d9730d" stroke-width="2.4"/>
+<text x="1092" y="146" font-size="15" fill="#d9730d" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">X6</text>
+<line x1="1204" y1="150" x2="1204" y2="748" stroke="#d9730d" stroke-width="2.4"/>
+<text x="1204" y="146" font-size="15" fill="#d9730d" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">X7</text>
+<line x1="330" y1="190" x2="1260" y2="190" stroke="#1f6feb" stroke-width="2.4"/>
+<text x="320" y="195" font-size="15" fill="#1f6feb" text-anchor="end" font-weight="bold" font-family="DejaVu Sans">Y0</text>
+<line x1="330" y1="248" x2="1260" y2="248" stroke="#1f6feb" stroke-width="2.4"/>
+<text x="320" y="253" font-size="15" fill="#1f6feb" text-anchor="end" font-weight="bold" font-family="DejaVu Sans">Y1</text>
+<line x1="330" y1="306" x2="1260" y2="306" stroke="#1f6feb" stroke-width="2.4"/>
+<text x="320" y="311" font-size="15" fill="#1f6feb" text-anchor="end" font-weight="bold" font-family="DejaVu Sans">Y2</text>
+<line x1="330" y1="364" x2="1260" y2="364" stroke="#1f6feb" stroke-width="2.4"/>
+<text x="320" y="369" font-size="15" fill="#1f6feb" text-anchor="end" font-weight="bold" font-family="DejaVu Sans">Y3</text>
+<line x1="330" y1="422" x2="1260" y2="422" stroke="#1f6feb" stroke-width="2.4"/>
+<text x="320" y="427" font-size="15" fill="#1f6feb" text-anchor="end" font-weight="bold" font-family="DejaVu Sans">Y4</text>
+<line x1="330" y1="480" x2="1260" y2="480" stroke="#1f6feb" stroke-width="2.4"/>
+<text x="320" y="485" font-size="15" fill="#1f6feb" text-anchor="end" font-weight="bold" font-family="DejaVu Sans">Y5</text>
+<line x1="330" y1="538" x2="1260" y2="538" stroke="#1f6feb" stroke-width="2.4"/>
+<text x="320" y="543" font-size="15" fill="#1f6feb" text-anchor="end" font-weight="bold" font-family="DejaVu Sans">Y6</text>
+<line x1="330" y1="596" x2="1260" y2="596" stroke="#1f6feb" stroke-width="2.4"/>
+<text x="320" y="601" font-size="15" fill="#1f6feb" text-anchor="end" font-weight="bold" font-family="DejaVu Sans">Y7</text>
+<line x1="330" y1="654" x2="1260" y2="654" stroke="#1f6feb" stroke-width="2.4"/>
+<text x="320" y="659" font-size="15" fill="#1f6feb" text-anchor="end" font-weight="bold" font-family="DejaVu Sans">Y8</text>
+<line x1="330" y1="712" x2="1260" y2="712" stroke="#1f6feb" stroke-width="2.4"/>
+<text x="320" y="717" font-size="15" fill="#1f6feb" text-anchor="end" font-weight="bold" font-family="DejaVu Sans">Y9</text>
+<circle cx="420" cy="190" r="4.5" fill="#222"/>
+<rect x="423" y="177" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="454" y="195" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">ESC</text>
+<line x1="420" y1="190" x2="423" y2="190" stroke="#222" stroke-width="1.6"/>
+<circle cx="532" cy="190" r="4.5" fill="#222"/>
+<rect x="535" y="177" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="566" y="195" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">TAB</text>
+<line x1="532" y1="190" x2="535" y2="190" stroke="#222" stroke-width="1.6"/>
+<circle cx="644" cy="190" r="4.5" fill="#222"/>
+<rect x="647" y="177" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="678" y="195" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">A</text>
+<line x1="644" y1="190" x2="647" y2="190" stroke="#222" stroke-width="1.6"/>
+<circle cx="756" cy="190" r="4.5" fill="#222"/>
+<rect x="759" y="177" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="790" y="195" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">Z</text>
+<line x1="756" y1="190" x2="759" y2="190" stroke="#222" stroke-width="1.6"/>
+<circle cx="420" cy="248" r="4.5" fill="#222"/>
+<rect x="423" y="235" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="454" y="253" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">1</text>
+<line x1="420" y1="248" x2="423" y2="248" stroke="#222" stroke-width="1.6"/>
+<circle cx="532" cy="248" r="4.5" fill="#222"/>
+<rect x="535" y="235" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="566" y="253" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">Q</text>
+<line x1="532" y1="248" x2="535" y2="248" stroke="#222" stroke-width="1.6"/>
+<circle cx="644" cy="248" r="4.5" fill="#222"/>
+<rect x="647" y="235" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="678" y="253" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">D</text>
+<line x1="644" y1="248" x2="647" y2="248" stroke="#222" stroke-width="1.6"/>
+<circle cx="756" cy="248" r="4.5" fill="#222"/>
+<rect x="759" y="235" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="790" y="253" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">X</text>
+<line x1="756" y1="248" x2="759" y2="248" stroke="#222" stroke-width="1.6"/>
+<circle cx="420" cy="306" r="4.5" fill="#222"/>
+<rect x="423" y="293" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="454" y="311" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">2</text>
+<line x1="420" y1="306" x2="423" y2="306" stroke="#222" stroke-width="1.6"/>
+<circle cx="532" cy="306" r="4.5" fill="#222"/>
+<rect x="535" y="293" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="566" y="311" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">W</text>
+<line x1="532" y1="306" x2="535" y2="306" stroke="#222" stroke-width="1.6"/>
+<circle cx="644" cy="306" r="4.5" fill="#222"/>
+<rect x="647" y="293" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="678" y="311" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">S</text>
+<line x1="644" y1="306" x2="647" y2="306" stroke="#222" stroke-width="1.6"/>
+<circle cx="756" cy="306" r="4.5" fill="#222"/>
+<rect x="759" y="293" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="790" y="311" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">C</text>
+<line x1="756" y1="306" x2="759" y2="306" stroke="#222" stroke-width="1.6"/>
+<circle cx="420" cy="364" r="4.5" fill="#222"/>
+<rect x="423" y="351" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="454" y="369" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">3</text>
+<line x1="420" y1="364" x2="423" y2="364" stroke="#222" stroke-width="1.6"/>
+<circle cx="532" cy="364" r="4.5" fill="#222"/>
+<rect x="535" y="351" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="566" y="369" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">E</text>
+<line x1="532" y1="364" x2="535" y2="364" stroke="#222" stroke-width="1.6"/>
+<circle cx="644" cy="364" r="4.5" fill="#222"/>
+<rect x="647" y="351" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="678" y="369" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">H</text>
+<line x1="644" y1="364" x2="647" y2="364" stroke="#222" stroke-width="1.6"/>
+<circle cx="756" cy="364" r="4.5" fill="#222"/>
+<rect x="759" y="351" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="790" y="369" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">V</text>
+<line x1="756" y1="364" x2="759" y2="364" stroke="#222" stroke-width="1.6"/>
+<circle cx="420" cy="422" r="4.5" fill="#222"/>
+<rect x="423" y="409" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="454" y="427" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">4</text>
+<line x1="420" y1="422" x2="423" y2="422" stroke="#222" stroke-width="1.6"/>
+<circle cx="532" cy="422" r="4.5" fill="#222"/>
+<rect x="535" y="409" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="566" y="427" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">R</text>
+<line x1="532" y1="422" x2="535" y2="422" stroke="#222" stroke-width="1.6"/>
+<circle cx="644" cy="422" r="4.5" fill="#222"/>
+<rect x="647" y="409" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="678" y="427" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">F</text>
+<line x1="644" y1="422" x2="647" y2="422" stroke="#222" stroke-width="1.6"/>
+<circle cx="756" cy="422" r="4.5" fill="#222"/>
+<rect x="759" y="409" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="790" y="427" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">B</text>
+<line x1="756" y1="422" x2="759" y2="422" stroke="#222" stroke-width="1.6"/>
+<circle cx="420" cy="480" r="4.5" fill="#222"/>
+<rect x="423" y="467" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="454" y="485" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">6</text>
+<line x1="420" y1="480" x2="423" y2="480" stroke="#222" stroke-width="1.6"/>
+<circle cx="532" cy="480" r="4.5" fill="#222"/>
+<rect x="535" y="467" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="566" y="485" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">Y</text>
+<line x1="532" y1="480" x2="535" y2="480" stroke="#222" stroke-width="1.6"/>
+<circle cx="644" cy="480" r="4.5" fill="#222"/>
+<rect x="647" y="467" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="678" y="485" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">G</text>
+<line x1="644" y1="480" x2="647" y2="480" stroke="#222" stroke-width="1.6"/>
+<circle cx="756" cy="480" r="4.5" fill="#222"/>
+<rect x="759" y="467" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="790" y="485" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">N</text>
+<line x1="756" y1="480" x2="759" y2="480" stroke="#222" stroke-width="1.6"/>
+<circle cx="420" cy="538" r="4.5" fill="#222"/>
+<rect x="423" y="525" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="454" y="543" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">5</text>
+<line x1="420" y1="538" x2="423" y2="538" stroke="#222" stroke-width="1.6"/>
+<circle cx="532" cy="538" r="4.5" fill="#222"/>
+<rect x="535" y="525" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="566" y="543" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">T</text>
+<line x1="532" y1="538" x2="535" y2="538" stroke="#222" stroke-width="1.6"/>
+<circle cx="644" cy="538" r="4.5" fill="#222"/>
+<rect x="647" y="525" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="678" y="543" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">J</text>
+<line x1="644" y1="538" x2="647" y2="538" stroke="#222" stroke-width="1.6"/>
+<circle cx="756" cy="538" r="4.5" fill="#222"/>
+<rect x="759" y="525" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="790" y="543" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">M</text>
+<line x1="756" y1="538" x2="759" y2="538" stroke="#222" stroke-width="1.6"/>
+<circle cx="868" cy="538" r="4.5" fill="#222"/>
+<rect x="871" y="525" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="902" y="543" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">\</text>
+<line x1="868" y1="538" x2="871" y2="538" stroke="#222" stroke-width="1.6"/>
+<circle cx="980" cy="538" r="4.5" fill="#222"/>
+<rect x="983" y="525" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="1014" y="543" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">`</text>
+<line x1="980" y1="538" x2="983" y2="538" stroke="#222" stroke-width="1.6"/>
+<circle cx="1092" cy="538" r="4.5" fill="#222"/>
+<rect x="1095" y="525" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="1126" y="543" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">RET</text>
+<line x1="1092" y1="538" x2="1095" y2="538" stroke="#222" stroke-width="1.6"/>
+<circle cx="1204" cy="538" r="4.5" fill="#222"/>
+<rect x="1207" y="525" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="1238" y="543" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">DEL</text>
+<line x1="1204" y1="538" x2="1207" y2="538" stroke="#222" stroke-width="1.6"/>
+<circle cx="420" cy="596" r="4.5" fill="#222"/>
+<rect x="423" y="583" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="454" y="601" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">7</text>
+<line x1="420" y1="596" x2="423" y2="596" stroke="#222" stroke-width="1.6"/>
+<circle cx="532" cy="596" r="4.5" fill="#222"/>
+<rect x="535" y="583" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="566" y="601" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">U</text>
+<line x1="532" y1="596" x2="535" y2="596" stroke="#222" stroke-width="1.6"/>
+<circle cx="644" cy="596" r="4.5" fill="#222"/>
+<rect x="647" y="583" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="678" y="601" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">K</text>
+<line x1="644" y1="596" x2="647" y2="596" stroke="#222" stroke-width="1.6"/>
+<circle cx="756" cy="596" r="4.5" fill="#222"/>
+<rect x="759" y="583" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="790" y="601" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">,</text>
+<line x1="756" y1="596" x2="759" y2="596" stroke="#222" stroke-width="1.6"/>
+<circle cx="868" cy="596" r="4.5" fill="#222"/>
+<rect x="871" y="583" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="902" y="601" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">=</text>
+<line x1="868" y1="596" x2="871" y2="596" stroke="#222" stroke-width="1.6"/>
+<circle cx="980" cy="596" r="4.5" fill="#222"/>
+<rect x="983" y="583" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="1014" y="601" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">P</text>
+<line x1="980" y1="596" x2="983" y2="596" stroke="#222" stroke-width="1.6"/>
+<circle cx="1092" cy="596" r="4.5" fill="#222"/>
+<rect x="1095" y="583" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="1126" y="601" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">↑</text>
+<line x1="1092" y1="596" x2="1095" y2="596" stroke="#222" stroke-width="1.6"/>
+<circle cx="1204" cy="596" r="4.5" fill="#222"/>
+<rect x="1207" y="583" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="1238" y="601" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">↓</text>
+<line x1="1204" y1="596" x2="1207" y2="596" stroke="#222" stroke-width="1.6"/>
+<circle cx="420" cy="654" r="4.5" fill="#222"/>
+<rect x="423" y="641" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="454" y="659" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">8</text>
+<line x1="420" y1="654" x2="423" y2="654" stroke="#222" stroke-width="1.6"/>
+<circle cx="532" cy="654" r="4.5" fill="#222"/>
+<rect x="535" y="641" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="566" y="659" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">I</text>
+<line x1="532" y1="654" x2="535" y2="654" stroke="#222" stroke-width="1.6"/>
+<circle cx="644" cy="654" r="4.5" fill="#222"/>
+<rect x="647" y="641" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="678" y="659" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">;</text>
+<line x1="644" y1="654" x2="647" y2="654" stroke="#222" stroke-width="1.6"/>
+<circle cx="756" cy="654" r="4.5" fill="#222"/>
+<rect x="759" y="641" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="790" y="659" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">.</text>
+<line x1="756" y1="654" x2="759" y2="654" stroke="#222" stroke-width="1.6"/>
+<circle cx="868" cy="654" r="4.5" fill="#222"/>
+<rect x="871" y="641" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="902" y="659" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">0</text>
+<line x1="868" y1="654" x2="871" y2="654" stroke="#222" stroke-width="1.6"/>
+<circle cx="980" cy="654" r="4.5" fill="#222"/>
+<rect x="983" y="641" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="1014" y="659" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">[</text>
+<line x1="980" y1="654" x2="983" y2="654" stroke="#222" stroke-width="1.6"/>
+<circle cx="1092" cy="654" r="4.5" fill="#222"/>
+<rect x="1095" y="641" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="1126" y="659" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">SPACE</text>
+<line x1="1092" y1="654" x2="1095" y2="654" stroke="#222" stroke-width="1.6"/>
+<circle cx="1204" cy="654" r="4.5" fill="#222"/>
+<rect x="1207" y="641" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="1238" y="659" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">←</text>
+<line x1="1204" y1="654" x2="1207" y2="654" stroke="#222" stroke-width="1.6"/>
+<circle cx="420" cy="712" r="4.5" fill="#222"/>
+<rect x="423" y="699" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="454" y="717" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">9</text>
+<line x1="420" y1="712" x2="423" y2="712" stroke="#222" stroke-width="1.6"/>
+<circle cx="532" cy="712" r="4.5" fill="#222"/>
+<rect x="535" y="699" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="566" y="717" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">O</text>
+<line x1="532" y1="712" x2="535" y2="712" stroke="#222" stroke-width="1.6"/>
+<circle cx="644" cy="712" r="4.5" fill="#222"/>
+<rect x="647" y="699" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="678" y="717" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">L</text>
+<line x1="644" y1="712" x2="647" y2="712" stroke="#222" stroke-width="1.6"/>
+<circle cx="756" cy="712" r="4.5" fill="#222"/>
+<rect x="759" y="699" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="790" y="717" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">/</text>
+<line x1="756" y1="712" x2="759" y2="712" stroke="#222" stroke-width="1.6"/>
+<circle cx="868" cy="712" r="4.5" fill="#222"/>
+<rect x="871" y="699" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="902" y="717" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">-</text>
+<line x1="868" y1="712" x2="871" y2="712" stroke="#222" stroke-width="1.6"/>
+<circle cx="980" cy="712" r="4.5" fill="#222"/>
+<rect x="983" y="699" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="1014" y="717" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">]</text>
+<line x1="980" y1="712" x2="983" y2="712" stroke="#222" stroke-width="1.6"/>
+<circle cx="1092" cy="712" r="4.5" fill="#222"/>
+<rect x="1095" y="699" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="1126" y="717" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">'</text>
+<line x1="1092" y1="712" x2="1095" y2="712" stroke="#222" stroke-width="1.6"/>
+<circle cx="1204" cy="712" r="4.5" fill="#222"/>
+<rect x="1207" y="699" width="62" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="1238" y="717" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">→</text>
+<line x1="1204" y1="712" x2="1207" y2="712" stroke="#222" stroke-width="1.6"/>
+<text x="330" y="772" font-size="18" fill="#222" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">Клавиши вне матрицы (замыкают линию на GND)</text>
+<text x="330" y="808" font-size="14" fill="#7a3fb0" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">SHIFT</text>
+<line x1="330" y1="820" x2="330" y2="854" stroke="#7a3fb0" stroke-width="2.4"/>
+<rect x="295" y="855" width="70" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="330" y="873" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">SHIFT_L</text>
+<line x1="330" y1="882" x2="330" y2="906" stroke="#2a7d2e" stroke-width="2.4"/>
+<path d="M321 906 h18 M324 913 h12 M327 920 h6" stroke="#2a7d2e" stroke-width="2.4"/>
+<text x="330" y="940" font-size="11" fill="#666" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans">SHIFT_L, SHIFT_R</text>
+<text x="500" y="808" font-size="14" fill="#7a3fb0" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">CNTL</text>
+<line x1="500" y1="820" x2="500" y2="854" stroke="#7a3fb0" stroke-width="2.4"/>
+<rect x="465" y="855" width="70" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="500" y="873" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">CTRL</text>
+<line x1="500" y1="882" x2="500" y2="906" stroke="#2a7d2e" stroke-width="2.4"/>
+<path d="M491 906 h18 M494 913 h12 M497 920 h6" stroke="#2a7d2e" stroke-width="2.4"/>
+<text x="500" y="940" font-size="11" fill="#666" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans">CONTROL</text>
+<text x="670" y="808" font-size="14" fill="#7a3fb0" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">CAPSLOCK</text>
+<line x1="670" y1="820" x2="670" y2="854" stroke="#7a3fb0" stroke-width="2.4"/>
+<rect x="635" y="855" width="70" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="670" y="873" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">CAPS</text>
+<line x1="670" y1="882" x2="670" y2="906" stroke="#2a7d2e" stroke-width="2.4"/>
+<path d="M661 906 h18 M664 913 h12 M667 920 h6" stroke="#2a7d2e" stroke-width="2.4"/>
+<text x="670" y="940" font-size="11" fill="#666" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans">CAPS</text>
+<text x="840" y="808" font-size="14" fill="#7a3fb0" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">RESET</text>
+<line x1="840" y1="820" x2="840" y2="854" stroke="#7a3fb0" stroke-width="2.4"/>
+<rect x="805" y="855" width="70" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="840" y="873" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">RESET</text>
+<line x1="840" y1="882" x2="840" y2="906" stroke="#2a7d2e" stroke-width="2.4"/>
+<path d="M831 906 h18 M834 913 h12 M837 920 h6" stroke="#2a7d2e" stroke-width="2.4"/>
+<text x="840" y="940" font-size="11" fill="#666" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans">RESET (с CNTL)</text>
+<text x="1010" y="808" font-size="14" fill="#7a3fb0" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">SW0</text>
+<line x1="1010" y1="820" x2="1010" y2="854" stroke="#7a3fb0" stroke-width="2.4"/>
+<rect x="975" y="855" width="70" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="1010" y="873" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">OA</text>
+<line x1="1010" y1="882" x2="1010" y2="906" stroke="#2a7d2e" stroke-width="2.4"/>
+<path d="M1001 906 h18 M1004 913 h12 M1007 920 h6" stroke="#2a7d2e" stroke-width="2.4"/>
+<text x="1010" y="940" font-size="11" fill="#666" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans">OPEN APPLE</text>
+<text x="1180" y="808" font-size="14" fill="#7a3fb0" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">SW1</text>
+<line x1="1180" y1="820" x2="1180" y2="854" stroke="#7a3fb0" stroke-width="2.4"/>
+<rect x="1145" y="855" width="70" height="26" rx="6" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<text x="1180" y="873" font-size="13" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">CA</text>
+<line x1="1180" y1="882" x2="1180" y2="906" stroke="#2a7d2e" stroke-width="2.4"/>
+<path d="M1171 906 h18 M1174 913 h12 M1177 920 h6" stroke="#2a7d2e" stroke-width="2.4"/>
+<text x="1180" y="940" font-size="11" fill="#666" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans">CLOSED APPLE</text>
+<text x="330" y="992" font-size="18" fill="#222" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">Индикация (в окне между ` и Open Apple)</text>
+<text x="330" y="1022" font-size="13" fill="#2a7d2e" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">+5V</text>
+<line x1="366" y1="1018" x2="400" y2="1018" stroke="#222" stroke-width="2"/>
+<rect x="400" y="1006" width="64" height="24" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="432" y="1023" font-size="12" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">330 Ω</text>
+<line x1="464" y1="1018" x2="520" y2="1018" stroke="#222" stroke-width="2"/>
+<polygon points="520,1004 520,1032 544,1018" fill="#fff" stroke="#222" stroke-width="2"/>
+<line x1="544" y1="1002" x2="544" y2="1034" stroke="#222" stroke-width="2.4"/>
+<line x1="544" y1="1018" x2="592" y2="1018" stroke="#222" stroke-width="2"/>
+<text x="532" y="1058" font-size="12" fill="#666" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans">D_PWR</text>
+<text x="600" y="1023" font-size="13" fill="#2a7d2e" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">GND</text>
+<text x="800" y="1022" font-size="13" fill="#2a7d2e" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">+5V</text>
+<line x1="836" y1="1018" x2="870" y2="1018" stroke="#222" stroke-width="2"/>
+<rect x="870" y="1006" width="64" height="24" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="902" y="1023" font-size="12" fill="#222" text-anchor="middle" font-weight="bold" font-family="DejaVu Sans">330 Ω</text>
+<line x1="934" y1="1018" x2="990" y2="1018" stroke="#222" stroke-width="2"/>
+<polygon points="990,1004 990,1032 1014,1018" fill="#fff" stroke="#222" stroke-width="2"/>
+<line x1="1014" y1="1002" x2="1014" y2="1034" stroke="#222" stroke-width="2.4"/>
+<line x1="1014" y1="1018" x2="1062" y2="1018" stroke="#222" stroke-width="2"/>
+<text x="1002" y="1058" font-size="12" fill="#666" text-anchor="middle" font-weight="normal" font-family="DejaVu Sans">D_CAPS</text>
+<text x="1070" y="1023" font-size="13" fill="#7a3fb0" text-anchor="start" font-weight="bold" font-family="DejaVu Sans">CAPSLOCK</text>
+</svg>
