@@ -33,7 +33,9 @@
 | [`fabrication/apple2e-keyboard-gerbers.zip`](fabrication/apple2e-keyboard-gerbers.zip) | Gerber X2 и сверловка Excellon — загружается на фабрику как есть |
 | `fabrication/gerber/` | то же в распакованном виде |
 | `fabrication/plate-edge.dxf`, `fabrication/plate.step` | пластина (контур, вырезы 14 × 14 под MX, отверстия стабилизаторов) |
-| [`fabrication/bom.csv`](fabrication/bom.csv) | список компонентов |
+| [`fabrication/bom.csv`](fabrication/bom.csv) | BOM по группам (в том числе колпачки, стабилизаторы, кабель) |
+| [`fabrication/bom_detail.csv`](fabrication/bom_detail.csv) | BOM по обозначениям |
+| [`fabrication/positions.csv`](fabrication/positions.csv) | координаты компонентов (для сборки) |
 
 Параметры заказа платы: 2 слоя, 1,6 мм, зелёная маска, белая шелкография, финиш ENIG (логотип из открытой меди; при HASL полосы будут серебристыми), минимальная дорожка и зазор 0,3 мм.
 
