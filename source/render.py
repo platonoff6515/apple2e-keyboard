@@ -33,6 +33,14 @@ TEXT = {"CONTROL": "CTRL", "SHIFT_L": "SHIFT", "SHIFT_R": "SHIFT", "CAPS": "CAPS
         "UP": "↑", "DOWN": "↓", "SPACE": "", "RETURN": "RETURN", "DELETE": "DELETE"}
 
 
+def board_holes():
+    """Сквозные отверстия платы (PTH и NPTH) в координатах сетки клавиш: (x, y, диаметр)."""
+    import pcbnew
+    b = pcbnew.LoadBoard(os.path.join(HERE, "kicad", "apple2e-keyboard.kicad_pcb"))
+    return [(p.GetPosition().x / 1e6 - B.OX, p.GetPosition().y / 1e6 - B.OY, p.GetDrillSize().x / 1e6)
+            for p in b.GetPads() if p.GetDrillSize().x > 0]
+
+
 def font(sz):
     return ImageFont.truetype(FONT, sz)
 
@@ -49,6 +57,10 @@ def render_top(scale=7.0):
         return ((x - x0) * scale, (y - y0) * scale)
 
     d.polygon([P(*p) for p in B.OUTLINE], fill=(38, 38, 42), outline=(10, 10, 10))
+    for hx, hy, hd in board_holes():                           # отверстия платы
+        cx, cy = P(hx, hy)
+        r = hd / 2.0 * scale
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(245, 245, 245))
     for name, x, y, w in B.key_centers():                      # вырезы пластины 14x14
         h = 7.0
         d.rectangle([P(x - h, y - h), P(x + h, y + h)], fill=(18, 18, 20))
@@ -89,7 +101,7 @@ def box_faces(pts, faces):
     return [[pts[i] for i in f] for f in faces]
 
 
-def render_iso(az_deg=-18.0, el_deg=42.0, W=2600, H=1100, ss=2):
+def render_iso(az_deg=-18.0, el_deg=42.0, W=2600, H=1100, ss=2, bare=False, name="render_iso.jpg"):
     az, el = math.radians(az_deg), math.radians(el_deg)
     ca, sa, ce, se = math.cos(az), math.sin(az), math.cos(el), math.sin(el)
 
@@ -144,14 +156,18 @@ def render_iso(az_deg=-18.0, el_deg=42.0, W=2600, H=1100, ss=2):
 
     # плата и пластина
     prism(B.OUTLINE[::-1], -1.6, 0.0, (30, 120, 70), (20, 80, 50), 0)
+    for hx, hy, hd in board_holes():                           # отверстия платы (видны сквозь окна)
+        poly = [(hx + hd / 2 * math.cos(a * math.pi / 8), hy + hd / 2 * math.sin(a * math.pi / 8)) for a in range(16)]
+        add([w3(px, py, 0.01) for (px, py) in poly[::-1]], (236, 238, 242), 0.5)
     # пластина: боковины и верх с отверстиями (отверстия дорисуем тёмным)
-    prism(B.OUTLINE[::-1], 3.4, 5.0, (70, 70, 76), (45, 45, 50), 1)
-    for name, x, y, w in B.key_centers():
+    if not bare:
+        prism(B.OUTLINE[::-1], 3.4, 5.0, (70, 70, 76), (45, 45, 50), 1)
+    for name_, x, y, w in ([] if bare else B.key_centers()):
         h = 7.0
         sq = [(x - h, y - h), (x + h, y - h), (x + h, y + h), (x - h, y + h)]
         add([w3(px, py, 5.0) for (px, py) in sq[::-1]], (14, 14, 16), 2)
     # переключатели и колпачки
-    for name, x, y, w in B.key_centers():
+    for name_, x, y, w in ([] if bare else B.key_centers()):
         for si, (pts, faces, rgb) in enumerate(G.model(w)):
             base = tuple(int(c * 255) for c in rgb)
             for f in box_faces(pts, faces):
@@ -168,7 +184,7 @@ def render_iso(az_deg=-18.0, el_deg=42.0, W=2600, H=1100, ss=2):
     for layer, _, pts, col in polys:
         d.polygon([(x * s + ox, y * s + oy) for (x, y) in pts], fill=col)
     img = img.resize((W, H), Image.LANCZOS)
-    img.save(os.path.join(OUT, "render_iso.jpg"), quality=92)
+    img.save(os.path.join(OUT, name), quality=92)
 
 
 # ---------------------------------------------------------------- медь из SVG KiCad
@@ -192,5 +208,6 @@ def render_pcb():
 if __name__ == "__main__":
     render_top()
     render_iso()
+    render_iso(az_deg=-12.0, el_deg=55.0, H=1000, bare=True, name="render_iso_board.jpg")
     render_pcb()
     print("готово:", sorted(f for f in os.listdir(OUT) if f.endswith(".jpg")))
