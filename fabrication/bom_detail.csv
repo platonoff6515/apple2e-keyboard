@@ -1,7 +1,7 @@
 ﻿Обозначение,Значение,Футпринт,Описание
 D_CAPS,LED 3mm,LED_D3.0mm,"Светодиод 3 мм, THT"
 D_PWR,LED 3mm,LED_D3.0mm,"Светодиод 3 мм, THT"
-J17,IDC 2x13,IDC-Header_2x13_P2.54mm_Vertical,"Разъём IDC-header 2×13, шаг 2,54 мм, вертикальный (J17)"
+J17,IDC 2x13,IDC-Header_2x13_P2.54mm_Vertical,"Разъём IDC-header 2×13, шаг 2,54 мм, вертикальный, на нижней стороне платы (J17)"
 R_CAPS,330R,R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal,"Резистор 330 Ом, 0,25 Вт, THT"
 R_PWR,330R,R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal,"Резистор 330 Ом, 0,25 Вт, THT"
 SW_0,MX,SW_Cherry_MX_1.00u_PCB,"Переключатель Cherry MX-совместимый, PCB 3/5 pin"

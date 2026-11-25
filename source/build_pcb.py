@@ -161,15 +161,18 @@ def build_board():
                                    pad.GetSizeX() / 1e6))
         b.Add(fp)
 
-    # --- разъём J17: IDC 2x13, пин 1 слева сверху, вертикально справа от клавиш ---
+    # --- разъём J17: IDC 2x13 вертикальный, справа от клавиш, на НИЖНЕЙ стороне платы ---
+    # сверху над платой пластина (5 мм) и рамка корпуса — шлейф уходит вниз, прямо в корпус к J17 материнской платы.
+    # Снизу разъём зеркальный: пин 1 справа сверху (u 284,54), чётные пины в ряду u 282,0 — те же отверстия, что раньше.
     j = load_fp("Connector_IDC", "IDC-Header_2x13_P2.54mm_Vertical")
     j.SetReference("J17")
-    j.SetPosition(pt(282.0, 28.0))
+    j.SetPosition(pt(284.54, 28.0))
     for pad in j.Pads():
         num = int(pad.GetNumber())
         # IDC: нечётные пины в одном ряду, чётные в другом — нумерация KiCad уже такая
         pad.SetNet(net(L.J17[num]))
     b.Add(j)
+    j.Flip(pt(284.54, 28.0), True)          # переворот только после добавления на плату (иначе pcbnew падает)
 
     # --- светодиоды в окне: питание и CapsLock (допущение: LED+R между +5V и линией CAPSLOCK) ---
     lx, ly = L.LED_WINDOW[0] * L.U, L.LED_WINDOW[1] * L.U
@@ -189,6 +192,17 @@ def build_board():
         for pad in r.Pads():
             pad.SetNet(net(a if pad.GetNumber() == "1" else c))
         b.Add(r)
+
+    # запрет трасс на F.Cu под логотипом (finish.py кладёт туда медные полосы после трассировки: x 279..299, y 64..78,4)
+    ko = pcbnew.ZONE(b)
+    ko.SetIsRuleArea(True)
+    ko.SetDoNotAllowTracks(True); ko.SetDoNotAllowVias(True); ko.SetDoNotAllowCopperPour(False)
+    ko.SetDoNotAllowPads(False); ko.SetDoNotAllowFootprints(False)
+    ko.SetLayer(pcbnew.F_Cu)
+    ol = ko.Outline(); ol.NewOutline()
+    for x, y in ((278.0, 63.0), (300.0, 63.0), (300.0, 79.4), (278.0, 79.4)):
+        ol.Append(pt(x, y))
+    b.Add(ko)
 
     edge_poly(b, OUTLINE)
     return b, stab_holes

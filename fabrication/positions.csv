@@ -1,7 +1,7 @@
 Ref,Val,Package,PosX,PosY,Rot,Side
+"J17","IDC-Header_2x13_P2.54mm_Vertical","IDC-Header_2x13_P2.54mm_Vertical",324.540000,-68.000000,180.000000,bottom
 "D_CAPS","LED_D3.0mm","LED_D3.0mm",90.825000,-122.725000,0.000000,top
 "D_PWR","LED_D3.0mm","LED_D3.0mm",84.425000,-122.725000,0.000000,top
-"J17","IDC-Header_2x13_P2.54mm_Vertical","IDC-Header_2x13_P2.54mm_Vertical",322.000000,-68.000000,0.000000,top
 "R_CAPS","330","R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal",85.085000,-133.225000,0.000000,top
 "R_PWR","330","R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal",85.085000,-129.225000,0.000000,top
 "SW_0","0","SW_Cherry_MX_1.00u_PCB",242.565000,-44.445000,0.000000,top
