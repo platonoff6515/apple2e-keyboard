@@ -1,50 +1,52 @@
-# Apple IIe Enhanced — клавиатура на переключателях MX
+# Apple IIe Enhanced — keyboard with MX switches
 
-Открытая реплика клавиатуры **Apple IIe Enhanced** (без цифрового блока): современная печатная плата под переключатели Cherry MX, которая подключается к материнской плате Apple IIe штатным ленточным кабелем (разъём J17, 26 pin). Исходные файлы KiCad 8, Gerber для заказа и 3D-модели — в репозитории.
+[Русская версия](README.ru.md)
 
-![Плата, вид сверху](docs/pcb_green_top.jpg)
+An open replica of the **Apple IIe Enhanced** keyboard (without numeric keypad): a modern PCB for Cherry MX switches that connects to the Apple IIe motherboard with the standard ribbon cable (connector J17, 26 pin). KiCad 8 sources, Gerbers for ordering and 3D models are in this repository.
 
-## Что это
+![Board, top view](docs/pcb_green_top.jpg)
 
-- 63 клавиши в оригинальной раскладке: 62 клавиши и отдельная RESET. Пробел 5,5U, Shift 2,25U, Control и Return 1,75U.
-- Плата двухслойная, около 340 × 102 мм, зелёная маска, золочёные полосы-логотип «радуга» (ENIG), пазы крепления как у оригинала.
-- Пассивная матрица 10 × 8 без диодов, как у оригинальной клавиатуры. Декодирует нажатия материнская плата.
-- Два светодиода: питание и Caps Lock.
-- Опционально — пластина с вырезами под MX и стабилизаторы (контур в DXF/STEP).
+## Overview
 
-![Вид снизу](docs/pcb_green_bottom.jpg)
+- 63 keys in the original layout: 62 keys plus a separate RESET. 5.5U space bar, 2.25U Shift, 1.75U Control and Return.
+- Two-layer board, about 340 × 102 mm, green solder mask, gold "rainbow" logo stripes (ENIG), mounting slots as on the original.
+- Passive 10 × 8 matrix without diodes, like the original keyboard. The motherboard decodes the key presses.
+- Two LEDs: power and Caps Lock.
+- Optional plate with cutouts for MX switches and stabilizers (outline in DXF/STEP).
 
-![3D-вид](docs/render_iso.jpg)
+![Bottom view](docs/pcb_green_bottom.jpg)
 
-![Плата, изометрия](docs/render_iso_board.jpg)
+![3D view](docs/render_iso.jpg)
 
-## Схема
+![Board, isometric](docs/render_iso_board.jpg)
 
-Схема соответствует разведённой плате.
+## Schematic
 
-![Схема](docs/schematic.svg)
+The schematic matches the routed board.
 
-Подробнее о матрице и распиновке: [docs/matrix.md](docs/matrix.md).
+![Schematic](docs/schematic.svg)
 
-## Файлы для производства
+More on the matrix and pinout: [docs/matrix.md](docs/matrix.md).
 
-| Файл | Что это |
+## Manufacturing files
+
+| File | What it is |
 |---|---|
-| [`fabrication/apple2e-keyboard-gerbers.zip`](fabrication/apple2e-keyboard-gerbers.zip) | Gerber X2 и сверловка Excellon — загружается на фабрику как есть |
-| `fabrication/gerber/` | то же в распакованном виде |
-| `fabrication/plate-edge.dxf`, `fabrication/plate.step` | пластина (контур, вырезы 14 × 14 под MX, отверстия стабилизаторов) |
-| [`fabrication/bom.csv`](fabrication/bom.csv) | BOM по группам (в том числе колпачки, стабилизаторы, кабель) |
-| [`fabrication/bom_detail.csv`](fabrication/bom_detail.csv) | BOM по обозначениям |
-| [`fabrication/positions.csv`](fabrication/positions.csv) | координаты компонентов (для сборки) |
+| [`fabrication/apple2e-keyboard-gerbers.zip`](fabrication/apple2e-keyboard-gerbers.zip) | Gerber X2 and Excellon drill files — upload to the fab as is |
+| `fabrication/gerber/` | the same, unpacked |
+| `fabrication/plate-edge.dxf`, `fabrication/plate.step` | plate (outline, 14 × 14 MX cutouts, stabilizer holes) |
+| [`fabrication/bom.csv`](fabrication/bom.csv) | grouped BOM (including keycaps, stabilizers, cable) |
+| [`fabrication/bom_detail.csv`](fabrication/bom_detail.csv) | BOM by reference designator |
+| [`fabrication/positions.csv`](fabrication/positions.csv) | component positions (for assembly) |
 
-Параметры заказа платы: 2 слоя, 1,6 мм, зелёная маска, белая шелкография, финиш ENIG (логотип из открытой меди; при HASL полосы будут серебристыми), минимальная дорожка и зазор 0,3 мм.
+Board order options: 2 layers, 1.6 mm, green solder mask, white silkscreen, ENIG finish (the logo is exposed copper; with HASL the stripes will be silver), minimum track and clearance 0.3 mm.
 
-## Файлы для доработки
+## Files for modification
 
-- `source/kicad/` — проекты KiCad 8: плата `apple2e-keyboard.kicad_pcb` (разведена, DRC без нарушений, неразведённых цепей нет) и пластина `plate.kicad_pcb`. Модели переключателей — в `source/kicad/models/`.
-- `3d/` — модель платы со всеми компонентами (STEP, GLB).
+- `source/kicad/` — KiCad 8 projects: the board `apple2e-keyboard.kicad_pcb` (routed, no DRC violations, no unrouted nets) and the plate `plate.kicad_pcb`. Switch models are in `source/kicad/models/`.
+- `3d/` — model of the board with all components (STEP, GLB).
 
-Экспорт Gerber из KiCad:
+Exporting Gerbers from KiCad:
 
 ```
 cd source
@@ -52,24 +54,24 @@ kicad-cli pcb export gerbers --layers F.Cu,B.Cu,F.Mask,B.Mask,F.Silkscreen,B.Sil
 kicad-cli pcb export drill --format excellon --excellon-separate-th --drill-origin absolute --excellon-units mm --generate-map --map-format gerberx2 -o gerber/ kicad/apple2e-keyboard.kicad_pcb
 ```
 
-## Статус и честные оговорки
+## Status and honest caveats
 
-Это ревизия **rev A**: плата ещё **не изготавливалась и не проверялась на железе**. Прежде чем заказывать тираж, учтите:
+This is **rev A**: the board has **not been manufactured or tested on hardware** yet. Before ordering a batch, note:
 
-- Разъём J17 ставится на **нижнюю сторону** платы: сверху над платой лежит пластина, а шлейф уходит вниз, прямо к материнской плате. Метка первого пина есть на нижней шелкографии.
-- Контур платы, пазы и положение разъёма J17 получены по фотографиям и сверены по двум источникам, погрешность около ±2 мм. Сверьте с живой клавиатурой.
-- Матрица взята из открытых источников; несколько клеток исправлены вручную, а положение UP/DOWN не подтверждено по Sather, «Understanding the Apple IIe» (стр. 7-16/7-17). См. [docs/matrix.md](docs/matrix.md).
-- Для пробела 5,5U взят стабилизатор 6,25U (5,5U в библиотеке нет).
-- CAPS LOCK — обычная кнопка, в оригинале с фиксацией.
-- Схема светодиодов (+5V — R — LED — GND и CAPSLOCK) — допущение.
-- Колпачки в 3D условные.
+- Connector J17 goes on the **underside** of the board: the plate sits above the board, and the ribbon cable runs down, straight to the motherboard. Pin 1 is marked on the bottom silkscreen.
+- The board outline, slots and J17 position were derived from photos and cross-checked against two sources; accuracy is about ±2 mm. Compare with a real keyboard.
+- The matrix comes from public sources; several cells were corrected by hand, and the UP/DOWN position is not confirmed against Sather, "Understanding the Apple IIe" (pp. 7-16/7-17). See [docs/matrix.md](docs/matrix.md).
+- The 5.5U space bar uses a 6.25U stabilizer (the library has no 5.5U one).
+- CAPS LOCK is a momentary switch; the original is latching.
+- The LED circuit (+5V — R — LED — GND and CAPSLOCK) is an assumption.
+- Keycaps in the 3D model are placeholders.
 
-Если вы нашли ошибку или собрали плату — напишите в Telegram-группе: [t.me/appleiirus](https://t.me/appleiirus).
+If you find a mistake or build the board, write to the Telegram group: [t.me/appleiirus](https://t.me/appleiirus).
 
-## Лицензия
+## License
 
-© 2026 Apple II RUS ([t.me/appleiirus](https://t.me/appleiirus)), автор — [@Platonoff_I](https://t.me/Platonoff_I).
+© 2026 Apple II RUS ([t.me/appleiirus](https://t.me/appleiirus)), author — [@Platonoff_I](https://t.me/Platonoff_I).
 
-- Плата, схема, Gerber, 3D-модели, картинки и документация — [CC BY 4.0](LICENSE-CC-BY-4.0.txt): можно свободно использовать, изменять и производить в том числе в коммерческих целях, **при обязательном указании авторства** и ссылки на этот репозиторий.
+- Board, schematic, Gerbers, 3D models, images and documentation — [CC BY 4.0](LICENSE-CC-BY-4.0.txt): free to use, modify and manufacture, including commercially, **with mandatory attribution** and a link to this repository.
 
-«Apple» и «Apple IIe» — товарные знаки Apple Inc.; проект независимый и с компанией не связан.
+"Apple" and "Apple IIe" are trademarks of Apple Inc.; this is an independent project not affiliated with the company.
