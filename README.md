@@ -85,6 +85,3 @@ kicad-cli pcb export drill --format excellon --excellon-separate-th --drill-orig
 - Скрипты-генераторы в `source/` — [MIT](source/LICENSE) (копирайт нужно сохранять).
 
 «Apple» и «Apple IIe» — товарные знаки Apple Inc.; проект независимый и с компанией не связан.
-
----
-Рабочий репозиторий с историей и справочными материалами: `apple2e-keyboard-dev`.
