@@ -20,7 +20,7 @@
 
 ## Схема
 
-Схема собрана скриптом из тех же данных, по которым разведена плата (`source/layout.py`).
+Схема соответствует разведённой плате.
 
 ![Схема](docs/schematic.svg)
 
@@ -42,23 +42,12 @@
 ## Файлы для доработки
 
 - `source/kicad/` — проекты KiCad 8: плата `apple2e-keyboard.kicad_pcb` (разведена, DRC без нарушений, неразведённых цепей нет) и пластина `plate.kicad_pcb`. Модели переключателей — в `source/kicad/models/`.
-- `source/*.py` — генераторы. Раскладка и цепи задаются в `layout.py`, контур платы — в `build_pcb.py`. Хотите другую раскладку или размер — правьте их и пересобирайте.
 - `3d/` — модель платы со всеми компонентами (STEP, GLB).
 
-Пересборка (нужен KiCad 8 с Python-модулем `pcbnew`, для разводки — Freerouting, Java и xvfb):
+Экспорт Gerber из KiCad:
 
 ```
 cd source
-python3 gen_models.py   # 3D-модели переключателей
-python3 build_pcb.py    # плата и пластина (стирает разводку!)
-python3 route.py        # автотрассировка
-python3 finish.py       # заливка GND, шелкография, логотип
-python3 render.py && python3 mask_render.py && python3 schematic.py   # картинки
-```
-
-Gerber:
-
-```
 kicad-cli pcb export gerbers --layers F.Cu,B.Cu,F.Mask,B.Mask,F.Silkscreen,B.Silkscreen,Edge.Cuts --subtract-soldermask -o gerber/ kicad/apple2e-keyboard.kicad_pcb
 kicad-cli pcb export drill --format excellon --excellon-separate-th --drill-origin absolute --excellon-units mm --generate-map --map-format gerberx2 -o gerber/ kicad/apple2e-keyboard.kicad_pcb
 ```
@@ -82,6 +71,5 @@ kicad-cli pcb export drill --format excellon --excellon-separate-th --drill-orig
 © 2026 Apple II RUS ([t.me/appleiirus](https://t.me/appleiirus)), автор — [@Platonoff_I](https://t.me/Platonoff_I).
 
 - Плата, схема, Gerber, 3D-модели, картинки и документация — [CC BY 4.0](LICENSE-CC-BY-4.0.txt): можно свободно использовать, изменять и производить в том числе в коммерческих целях, **при обязательном указании авторства** и ссылки на этот репозиторий.
-- Скрипты-генераторы в `source/` — [MIT](source/LICENSE) (копирайт нужно сохранять).
 
 «Apple» и «Apple IIe» — товарные знаки Apple Inc.; проект независимый и с компанией не связан.
