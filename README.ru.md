@@ -34,7 +34,8 @@
 |---|---|
 | [`fabrication/apple2e-keyboard-gerbers.zip`](fabrication/apple2e-keyboard-gerbers.zip) | Gerber X2 и сверловка Excellon — загружается на фабрику как есть |
 | `fabrication/gerber/` | то же в распакованном виде |
-| `fabrication/plate-edge.dxf`, `fabrication/plate.step` | пластина (контур, вырезы 14 × 14 под MX, отверстия стабилизаторов) |
+| [`fabrication/plate-gerbers.zip`](fabrication/plate-gerbers.zip) | Gerber пластины — заказывается отдельно, как плата без меди (FR4, 1,5–1,6 мм) |
+| `fabrication/plate-edge.dxf`, `fabrication/plate.step` | пластина (контур, окна 14 × 14 мм под MX, окна 7 × 15 мм под стабилизаторы) |
 | [`fabrication/bom.csv`](fabrication/bom.csv) | BOM по группам (в том числе колпачки, стабилизаторы, кабель) |
 | [`fabrication/bom_detail.csv`](fabrication/bom_detail.csv) | BOM по обозначениям |
 | [`fabrication/positions.csv`](fabrication/positions.csv) | координаты компонентов (для сборки) |
@@ -62,6 +63,7 @@ kicad-cli pcb export drill --format excellon --excellon-separate-th --drill-orig
 - Контур платы, пазы и положение разъёма J17 получены по фотографиям и сверены по двум источникам, погрешность около ±2 мм. Сверьте с живой клавиатурой.
 - Матрица взята из открытых источников; несколько клеток исправлены вручную, а положение UP/DOWN не подтверждено по Sather, «Understanding the Apple IIe» (стр. 7-16/7-17). См. [docs/matrix.ru.md](docs/matrix.ru.md).
 - Для пробела 5,5U взят стабилизатор 6,25U (5,5U в библиотеке нет).
+- Окна 7 × 15 мм под стабилизаторы в пластине **не проверены** по чертежу производителя и на реальных деталях. Перед заказом распечатайте `plate-edge.dxf` в масштабе 1:1 и сравните. Измерьте также расстояние между гнёздами на колпачке пробела: плата и пластина рассчитаны примерно на 100 мм.
 - CAPS LOCK — обычная кнопка, в оригинале с фиксацией.
 - Схема светодиодов (+5V — R — LED — GND и CAPSLOCK) — допущение.
 - Колпачки в 3D условные.

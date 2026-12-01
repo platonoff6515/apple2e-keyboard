@@ -34,7 +34,8 @@ More on the matrix and pinout: [docs/matrix.md](docs/matrix.md).
 |---|---|
 | [`fabrication/apple2e-keyboard-gerbers.zip`](fabrication/apple2e-keyboard-gerbers.zip) | Gerber X2 and Excellon drill files — upload to the fab as is |
 | `fabrication/gerber/` | the same, unpacked |
-| `fabrication/plate-edge.dxf`, `fabrication/plate.step` | plate (outline, 14 × 14 MX cutouts, stabilizer holes) |
+| [`fabrication/plate-gerbers.zip`](fabrication/plate-gerbers.zip) | plate Gerbers — order separately, as a board without copper (FR4, 1.5–1.6 mm) |
+| `fabrication/plate-edge.dxf`, `fabrication/plate.step` | plate (outline, 14 × 14 mm MX cutouts, 7 × 15 mm stabilizer cutouts) |
 | [`fabrication/bom.csv`](fabrication/bom.csv) | grouped BOM (including keycaps, stabilizers, cable) |
 | [`fabrication/bom_detail.csv`](fabrication/bom_detail.csv) | BOM by reference designator |
 | [`fabrication/positions.csv`](fabrication/positions.csv) | component positions (for assembly) |
@@ -62,6 +63,7 @@ This is **rev A**: the board has **not been manufactured or tested on hardware**
 - The board outline, slots and J17 position were derived from photos and cross-checked against two sources; accuracy is about ±2 mm. Compare with a real keyboard.
 - The matrix comes from public sources; several cells were corrected by hand, and the UP/DOWN position is not confirmed against Sather, "Understanding the Apple IIe" (pp. 7-16/7-17). See [docs/matrix.md](docs/matrix.md).
 - The 5.5U space bar uses a 6.25U stabilizer (the library has no 5.5U one).
+- The 7 × 15 mm stabilizer cutouts in the plate have **not been checked** against a manufacturer drawing or real parts. Print `plate-edge.dxf` at 1:1 and compare before ordering. Also measure the stem spacing of your space bar keycap: the board and plate assume about 100 mm.
 - CAPS LOCK is a momentary switch; the original is latching.
 - The LED circuit (+5V — R — LED — GND and CAPSLOCK) is an assumption.
 - Keycaps in the 3D model are placeholders.
