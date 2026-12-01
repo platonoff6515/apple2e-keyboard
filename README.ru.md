@@ -34,7 +34,7 @@
 |---|---|
 | [`fabrication/apple2e-keyboard-gerbers.zip`](fabrication/apple2e-keyboard-gerbers.zip) | Gerber X2 и сверловка Excellon — загружается на фабрику как есть |
 | `fabrication/gerber/` | то же в распакованном виде |
-| [`fabrication/plate-gerbers.zip`](fabrication/plate-gerbers.zip) | Gerber пластины — заказывается отдельно, как двухслойная плата (FR4, 1,5–1,6 мм): сплошная медь под маской с обеих сторон, без цепей и отверстий |
+| [`fabrication/plate-gerbers.zip`](fabrication/plate-gerbers.zip) | Gerber пластины — заказывается отдельно, как двухслойная плата без меди (FR4, 1,5–1,6 мм): маска и шелкография с обеих сторон, сверловка пустая |
 | `fabrication/plate-edge.dxf`, `fabrication/plate.step` | пластина (контур, окна 14 × 14 мм под MX, окна 7 × 15 мм под стабилизаторы) |
 | [`fabrication/bom.csv`](fabrication/bom.csv) | BOM по группам (в том числе колпачки, стабилизаторы, кабель) |
 | [`fabrication/bom_detail.csv`](fabrication/bom_detail.csv) | BOM по обозначениям |
