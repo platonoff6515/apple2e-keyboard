@@ -34,7 +34,7 @@ More on the matrix and pinout: [docs/matrix.md](docs/matrix.md).
 |---|---|
 | [`fabrication/apple2e-keyboard-gerbers.zip`](fabrication/apple2e-keyboard-gerbers.zip) | Gerber X2 and Excellon drill files — upload to the fab as is |
 | `fabrication/gerber/` | the same, unpacked |
-| [`fabrication/plate-gerbers.zip`](fabrication/plate-gerbers.zip) | plate Gerbers — order separately, as a board without copper (FR4, 1.5–1.6 mm) |
+| [`fabrication/plate-gerbers.zip`](fabrication/plate-gerbers.zip) | plate Gerbers — order separately, as a 2-layer board (FR4, 1.5–1.6 mm): solid copper under solder mask on both sides, no nets or drill holes |
 | `fabrication/plate-edge.dxf`, `fabrication/plate.step` | plate (outline, 14 × 14 mm MX cutouts, 7 × 15 mm stabilizer cutouts) |
 | [`fabrication/bom.csv`](fabrication/bom.csv) | grouped BOM (including keycaps, stabilizers, cable) |
 | [`fabrication/bom_detail.csv`](fabrication/bom_detail.csv) | BOM by reference designator |
